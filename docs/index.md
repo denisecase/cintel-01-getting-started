@@ -2,7 +2,9 @@
 
 Continuous Intelligence | Project 01 | Example Report
 
-## Overview
+## Example Project
+
+### Overview
 
 This project establishes a professional Python environment
 for developing and running continuous intelligence applications.
@@ -11,7 +13,7 @@ The objective is to demonstrate that a Python project can be
 configured, executed, verified, and maintained using
 a reproducible workflow.
 
-## Tools and Methods
+### Tools and Methods
 
 The project uses:
 
@@ -25,7 +27,7 @@ The project uses:
 The example pipeline is organized as a Python module
 with a `main()` function and structured logging.
 
-## Verification
+### Verification
 
 A successful execution displays:
 
@@ -35,6 +37,15 @@ The pipeline records execution details in a project log.
 
 These results demonstrate that the project environment
 can execute the example application.
+
+### Interpretation
+
+A working development environment is a prerequisite
+for building reliable analytical systems.
+
+This project establishes the foundation for subsequent
+work involving data ingestion, signal design,
+anomaly detection, monitoring, and system assessment.
 
 ## Perform Initial Technical Modification
 
@@ -61,14 +72,38 @@ Replace this with a description of what you observed after making the change.
 Did it match your prediction?
 Briefly explain.
 
-## Interpretation
+## Custom Project
 
-A working development environment is a prerequisite
-for building reliable analytical systems.
+Complete the sections that fit this project.
+Leave the others for later.
 
-This project establishes the foundation for subsequent
-work involving data ingestion, signal design,
-anomaly detection, monitoring, and system assessment.
+### System and Question
+
+Replace this with the system you are monitoring and your question.
+
+### Data
+
+Replace this with a description of your observations.
+
+### Signals
+
+Replace this with the signals you calculated and why they are useful.
+
+### Detection Rules
+
+Replace this with your thresholds and why they are reasonable.
+
+### Change Over Time
+
+Replace this with your rolling windows or baseline comparison.
+
+### Assessment
+
+Replace this with what the evidence says about the system.
+
+### Limitations
+
+Replace this with what your approach could miss.
 
 ## Documentation Index
 
