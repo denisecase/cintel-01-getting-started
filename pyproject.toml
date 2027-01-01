@@ -24,7 +24,7 @@ version = "0.1.0"
 
 dependencies = [
     # REQ: External packages used by the project code.
-    "datafun-toolkit", # WHY: Provides professional Python utilities for privacy-preserving logging.
+    "privacy-logger", # WHY: Provides professional Python utilities for privacy-preserving logging.
 ]
 
 # ============================================================
@@ -66,7 +66,7 @@ default-groups = "all"
 exclude-newer = "7 days"
 
 # WHY: Some releases must be usable immediately.
-exclude-newer-package = { datafun-toolkit = false, cintel = false }
+exclude-newer-package = { privacy-logger = false, cintel = false }
 
 # ============================================================
 # === SECTION: BUILD SYSTEM ===

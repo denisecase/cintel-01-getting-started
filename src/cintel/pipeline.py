@@ -43,7 +43,7 @@ import logging
 from pathlib import Path
 
 # Then, external dependencies (must be listed in pyproject.toml)
-from datafun_toolkit.logger import get_logger, log_header, log_path
+from privacy_logger.logger import get_logger, log_header, log_path
 
 # === CONFIGURE LOGGER ===
 
@@ -80,7 +80,7 @@ def main() -> None:
 
     Can you tell what package it comes from?
 
-    It comes from the `datafun_toolkit.logger` package.
+    It comes from the `privacy_logger.logger` package.
 
     You can find it listed in `pyproject.toml`
     in the `[dependencies]` section.
